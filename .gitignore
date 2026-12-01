@@ -1,0 +1,6 @@
+/target
+
+# Local archives and scratch files
+*.7z
+*.rar
+*.zip
